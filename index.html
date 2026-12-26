@@ -17,9 +17,15 @@
       scroll-behavior: smooth;
     }
 
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid #777777;
+      outline-offset: 4px;
+    }
+
     body {
       font-family: Arial, Helvetica, sans-serif;
-      color: #102a56;
+      color: #171717;
       background: #ffffff;
       line-height: 1.6;
     }
@@ -29,10 +35,11 @@
       top: 0;
       z-index: 1000;
       background: rgba(255, 255, 255, 0.97);
-      border-bottom: 1px solid #e5ebf4;
+      border-bottom: 1px solid #e5e5e5;
     }
 
     nav {
+      position: relative;
       max-width: 1150px;
       margin: auto;
       padding: 17px 25px;
@@ -44,11 +51,25 @@
     .logo {
       font-size: 28px;
       font-weight: 800;
-      color: #1455c0;
+      color: #222222;
     }
 
     .logo span {
-      color: #102a56;
+      color: #171717;
+    }
+
+    .menu-toggle {
+      display: none;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid #cccccc;
+      border-radius: 8px;
+      padding: 9px 13px;
+      background: #ffffff;
+      color: #171717;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
     }
 
     .nav-links {
@@ -60,17 +81,17 @@
 
     .nav-links a {
       text-decoration: none;
-      color: #102a56;
+      color: #171717;
       font-weight: 600;
       font-size: 15px;
     }
 
     .nav-links a:hover {
-      color: #1455c0;
+      color: #222222;
     }
 
     .nav-button {
-      background: #1455c0;
+      background: #222222;
       color: white !important;
       padding: 11px 20px;
       border-radius: 25px;
@@ -81,8 +102,8 @@
       display: flex;
       align-items: center;
       background:
-        radial-gradient(circle at 85% 20%, #dceaff 0%, transparent 28%),
-        linear-gradient(135deg, #f7faff 0%, #ffffff 55%, #eef5ff 100%);
+        radial-gradient(circle at 85% 20%, #e8e8e8 0%, transparent 28%),
+        linear-gradient(135deg, #f8f8f8 0%, #ffffff 55%, #f0f0f0 100%);
     }
 
     .hero-content {
@@ -100,8 +121,8 @@
       display: inline-block;
       margin-bottom: 18px;
       padding: 8px 15px;
-      background: #eaf2ff;
-      color: #1455c0;
+      background: #ededed;
+      color: #222222;
       border-radius: 20px;
       font-size: 13px;
       font-weight: 700;
@@ -111,16 +132,16 @@
       font-size: clamp(42px, 6vw, 70px);
       line-height: 1.05;
       margin-bottom: 25px;
-      color: #102a56;
+      color: #171717;
     }
 
     .hero h1 span {
-      color: #1455c0;
+      color: #222222;
     }
 
     .hero p {
       font-size: 19px;
-      color: #5d6b82;
+      color: #666666;
       max-width: 620px;
       margin-bottom: 25px;
     }
@@ -142,23 +163,23 @@
     }
 
     .primary-btn {
-      background: #1455c0;
+      background: #222222;
       color: white;
     }
 
     .primary-btn:hover {
-      background: #0c3f92;
+      background: #000000;
       transform: translateY(-2px);
     }
 
     .secondary-btn {
-      border: 2px solid #1455c0;
-      color: #1455c0;
+      border: 2px solid #222222;
+      color: #222222;
       background: white;
     }
 
     .secondary-btn:hover {
-      background: #eef5ff;
+      background: #f0f0f0;
     }
 
     .float-card {
@@ -166,7 +187,7 @@
       border-radius: 30px;
       padding: 35px;
       box-shadow: 0 25px 60px rgba(20, 85, 192, 0.15);
-      border: 1px solid #e7eef9;
+      border: 1px solid #e5e5e5;
     }
 
     .card-top {
@@ -179,16 +200,16 @@
     .float-logo {
       font-size: 26px;
       font-weight: 800;
-      color: #1455c0;
+      color: #222222;
     }
 
     .float-logo span {
-      color: #102a56;
+      color: #171717;
     }
 
     .status {
-      background: #e8f8ee;
-      color: #18894d;
+      background: #ededed;
+      color: #333333;
       padding: 7px 12px;
       border-radius: 20px;
       font-size: 12px;
@@ -197,13 +218,13 @@
 
     .float-title {
       font-size: 15px;
-      color: #7a879b;
+      color: #777777;
     }
 
     .float-description {
       font-size: 25px;
       font-weight: 800;
-      color: #102a56;
+      color: #171717;
       margin: 7px 0 25px;
     }
 
@@ -212,26 +233,27 @@
       align-items: center;
       gap: 13px;
       padding: 14px 0;
-      border-top: 1px solid #edf0f5;
+      border-top: 1px solid #e9e9e9;
     }
 
     .feature-icon {
       width: 42px;
       height: 42px;
       border-radius: 50%;
-      background: #eef5ff;
-      color: #1455c0;
+      background: #f0f0f0;
+      color: #222222;
       display: grid;
       place-items: center;
       font-weight: bold;
     }
 
     .feature-line small {
-      color: #7a879b;
+      color: #777777;
     }
 
     section {
       padding: 90px 25px;
+      scroll-margin-top: 85px;
     }
 
     .section-container {
@@ -248,11 +270,11 @@
     .section-heading h2 {
       font-size: 42px;
       margin-bottom: 15px;
-      color: #102a56;
+      color: #171717;
     }
 
     .section-heading p {
-      color: #68758a;
+      color: #666666;
       font-size: 17px;
     }
 
@@ -268,7 +290,7 @@
 
     .float-box {
       padding: 35px 28px;
-      border: 1px solid #e5ebf4;
+      border: 1px solid #e5e5e5;
       border-radius: 22px;
       background: white;
       transition: 0.3s;
@@ -285,8 +307,8 @@
       border-radius: 16px;
       display: grid;
       place-items: center;
-      background: #eaf2ff;
-      color: #1455c0;
+      background: #ededed;
+      color: #222222;
       font-size: 25px;
       margin-bottom: 22px;
     }
@@ -297,11 +319,11 @@
     }
 
     .float-box p {
-      color: #68758a;
+      color: #666666;
     }
 
     .business {
-      background: #f6f9ff;
+      background: #f5f5f5;
     }
 
     .business-grid {
@@ -317,7 +339,7 @@
     }
 
     .business p {
-      color: #65738a;
+      color: #666666;
       margin-bottom: 20px;
       font-size: 17px;
     }
@@ -333,13 +355,13 @@
 
     .business-list li::before {
       content: "✓";
-      color: #1455c0;
+      color: #222222;
       margin-right: 10px;
       font-weight: bold;
     }
 
     .business-card {
-      background: #1455c0;
+      background: #222222;
       color: white;
       border-radius: 30px;
       padding: 45px;
@@ -365,7 +387,7 @@
       text-align: center;
       padding: 55px 30px;
       border-radius: 30px;
-      background: #f6f9ff;
+      background: #f5f5f5;
     }
 
     .mission-box h2 {
@@ -374,12 +396,12 @@
     }
 
     .mission-box p {
-      color: #65738a;
+      color: #666666;
       font-size: 18px;
     }
 
     .cta {
-      background: #102a56;
+      background: #171717;
       color: white;
       text-align: center;
     }
@@ -392,7 +414,7 @@
     .cta p {
       max-width: 650px;
       margin: auto auto 30px;
-      color: #cbd7ea;
+      color: #cccccc;
       font-size: 17px;
     }
 
@@ -406,7 +428,7 @@
     }
 
     .whatsapp-btn {
-      background: #25D366;
+      background: #222222;
       color: white;
       display: inline-block;
       padding: 15px 27px;
@@ -417,13 +439,13 @@
     }
 
     .whatsapp-btn:hover {
-      background: #1da851;
+      background: #000000;
       transform: translateY(-2px);
     }
 
     .email-btn {
       background: white;
-      color: #1455c0;
+      color: #222222;
       display: inline-block;
       padding: 15px 27px;
       border-radius: 30px;
@@ -433,19 +455,19 @@
     }
 
     .email-btn:hover {
-      background: #eef5ff;
+      background: #f0f0f0;
       transform: translateY(-2px);
     }
 
     .contact-details {
       margin-top: 28px;
-      color: #cbd7ea;
+      color: #cccccc;
       font-size: 15px;
     }
 
     footer {
-      background: #081a35;
-      color: #b9c6d9;
+      background: #101010;
+      color: #cccccc;
       padding: 55px 25px 25px;
     }
 
@@ -475,7 +497,7 @@
     }
 
     footer a {
-      color: #b9c6d9;
+      color: #cccccc;
       text-decoration: none;
     }
 
@@ -485,7 +507,7 @@
 
     .legal-name {
       margin-top: 12px;
-      color: #8797ae;
+      color: #999999;
       font-size: 12px;
     }
 
@@ -493,15 +515,45 @@
       max-width: 1150px;
       margin: 40px auto 0;
       padding-top: 20px;
-      border-top: 1px solid #243653;
+      border-top: 1px solid #3a3a3a;
       text-align: center;
       font-size: 13px;
     }
 
     @media (max-width: 850px) {
 
+      .menu-toggle {
+        display: inline-flex;
+      }
+
       .nav-links {
         display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px 25px 20px;
+        background: #ffffff;
+        border-bottom: 1px solid #e5e5e5;
+        box-shadow: 0 15px 25px rgba(0, 0, 0, 0.08);
+      }
+
+      .nav-links.is-open {
+        display: flex;
+      }
+
+      .nav-links li a {
+        display: block;
+        padding: 12px 0;
+      }
+
+      .nav-links .nav-button {
+        display: inline-block;
+        width: fit-content;
+        padding: 10px 20px;
       }
 
       .hero-content,
@@ -540,6 +592,73 @@
         gap: 30px;
       }
     }
+
+    /* SERVICES AND CAPABILITIES */
+
+    .services {
+      background: #f5f5f5;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px;
+    }
+
+    .service-card {
+      overflow: hidden;
+      background: #ffffff;
+      border: 1px solid #e5e5e5;
+      border-radius: 20px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 35px rgba(0, 0, 0, 0.08);
+    }
+
+    .service-card img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      filter: grayscale(100%);
+      background: #e5e5e5;
+    }
+
+    .service-card-content {
+      padding: 25px;
+    }
+
+    .service-card h3 {
+      margin-bottom: 10px;
+      color: #171717;
+      font-size: 22px;
+    }
+
+    .service-card p {
+      color: #666666;
+    }
+
+    .services-note {
+      margin: 30px auto 0;
+      max-width: 760px;
+      text-align: center;
+      color: #777777;
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .service-card-content {
+        padding: 22px;
+      }
+    }
+
   </style>
 </head>
 
@@ -554,7 +673,17 @@
         altra<span>.</span>
       </div>
 
-      <ul class="nav-links">
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+      >
+        ☰ <span>Menu</span>
+      </button>
+
+      <ul class="nav-links" id="primary-navigation">
 
         <li>
           <a href="#home">Home</a>
@@ -562,6 +691,10 @@
 
         <li>
           <a href="#altrafloat">Altrafloat</a>
+        </li>
+
+        <li>
+          <a href="#services">Services</a>
         </li>
 
         <li>
@@ -772,6 +905,99 @@
         </div>
 
       </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- SERVICES AND CAPABILITIES -->
+
+  <section class="services" id="services">
+
+    <div class="section-container">
+
+      <div class="section-heading">
+        <h2>Our Services &amp; Capabilities</h2>
+        <p>
+          Exploring practical solutions across trade, technology,
+          software and electrical engineering.
+        </p>
+      </div>
+
+      <div class="services-grid">
+
+        <article class="service-card">
+          <img
+            src="assets/images/general-merchant-warehouse.jpg"
+            alt="Cardboard boxes stored on shelves in a large warehouse"
+            loading="lazy"
+            decoding="async"
+          >
+          <div class="service-card-content">
+            <h3>General Merchant Services</h3>
+            <p>
+              General trading, wholesale supply, inventory and
+              merchant operations.
+            </p>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <img
+            src="assets/images/technology-data-centre.jpg"
+            alt="Modern data centre infrastructure"
+            loading="lazy"
+            decoding="async"
+          >
+          <div class="service-card-content">
+            <h3>Technology &amp; Innovation</h3>
+            <p>
+              Exploring digital infrastructure and technology-led
+              ideas for modern business needs.
+            </p>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <img
+            src="assets/images/software-development.jpg"
+            alt="Computer workstation used for software development"
+            loading="lazy"
+            decoding="async"
+          >
+          <div class="service-card-content">
+            <h3>Software Development &amp; Web Applications</h3>
+            <p>
+              Digital applications and web-based solutions designed
+              around practical user needs.
+            </p>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <img
+            src="assets/images/electrical-engineering.jpg"
+            alt="Electrical engineering equipment and control panels"
+            loading="lazy"
+            decoding="async"
+          >
+          <div class="service-card-content">
+            <h3>Electrical Engineering</h3>
+            <p>
+              An area of technical interest focused on electrical
+              systems, equipment and engineering solutions.
+            </p>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="services-note">
+        The photographs are illustrative and represent areas of
+        interest and capability. They are not presented as records
+        of completed Altra projects.
+      </p>
 
     </div>
 
@@ -1032,6 +1258,47 @@
     </div>
 
   </footer>
+
+
+<script>
+  (() => {
+    const menuButton = document.querySelector(".menu-toggle");
+    const navigation = document.querySelector("#primary-navigation");
+
+    if (!menuButton || !navigation) return;
+
+    function closeMenu() {
+      navigation.classList.remove("is-open");
+      menuButton.setAttribute("aria-expanded", "false");
+      menuButton.setAttribute("aria-label", "Open navigation menu");
+      menuButton.querySelector("span").textContent = "Menu";
+    }
+
+    menuButton.addEventListener("click", () => {
+      const isOpen = navigation.classList.toggle("is-open");
+
+      menuButton.setAttribute("aria-expanded", String(isOpen));
+      menuButton.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation menu" : "Open navigation menu"
+      );
+      menuButton.querySelector("span").textContent =
+        isOpen ? "Close" : "Menu";
+    });
+
+    navigation.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape") closeMenu();
+    });
+
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 850) closeMenu();
+    });
+  })();
+</script>
 
 </body>
 </html>
